@@ -32,5 +32,5 @@ app.use("/product", AddProductRouter);
 app.use("/bid",BidRouter)
 
 
-app.listen(3001);
+app.listen(3001, 'localhost');
 console.log("server invoked at link http://localhost:3001");
